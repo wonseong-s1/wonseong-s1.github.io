@@ -1,6 +1,6 @@
 :root {
-  --bg: #f4f2ec;
-  --surface: #fbfaf6;
+  --bg: #ffffff;
+  --surface: aliceblue;
   --text: #181817;
   --muted: #6d6a62;
   --line: #d9d4c9;
@@ -167,16 +167,17 @@ button { font: inherit; }
 
 .equation-card {
   position: relative;
-  min-height: 340px;
+  min-width: 500px;
+  min-height: 270px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 40px;
-  background:
+  padding: 12px;
+  /* background:
     linear-gradient(var(--line) 1px, transparent 1px),
     linear-gradient(90deg, var(--line) 1px, transparent 1px),
     var(--surface);
-  background-size: 34px 34px;
+  background-size: 34px 34px; */
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
   overflow: hidden;
